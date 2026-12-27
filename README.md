@@ -87,3 +87,8 @@ enterprise_rag_document_assistant/
 
 ## Resume description
 Built an end-to-end RAG document assistant using FastAPI, LangChain, Hugging Face embeddings, ChromaDB, and Groq LLM. Implemented PDF ingestion, semantic retrieval, grounded question answering, and page-level source references through a responsive web interface.
+
+## Screenshots
+<img width="959" height="442" alt="image" src="https://github.com/user-attachments/assets/d92f7f6f-14e5-4525-bd66-47a1335e1e15" />
+
+<img width="959" height="434" alt="image" src="https://github.com/user-attachments/assets/28862146-0291-45c8-b843-8a1def477dac" />
