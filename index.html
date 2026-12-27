@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Enterprise RAG Document Assistant</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <div class="brand-mark">R</div>
+      <div>
+        <h1>DocuMind <span>AI</span></h1>
+        <p>Enterprise RAG Document Assistant</p>
+      </div>
+      <div class="status"><i></i> API connected</div>
+    </header>
+
+    <main class="layout">
+      <aside class="sidebar">
+        <div class="section-heading">KNOWLEDGE BASE</div>
+        <div class="upload-card">
+          <div class="upload-icon">↑</div>
+          <h2>Upload documents</h2>
+          <p>Add PDF files to your searchable knowledge base.</p>
+          <label class="file-label" for="pdfFile">Choose PDF</label>
+          <input id="pdfFile" type="file" accept="application/pdf,.pdf" />
+          <div id="uploadStatus" class="small-status">PDF only · Maximum 20 MB</div>
+        </div>
+        <div class="section-heading docs-heading">INDEXED DOCUMENTS <button id="refreshDocs" title="Refresh">↻</button></div>
+        <ul id="documentsList" class="documents-list"><li class="muted">No documents indexed yet.</li></ul>
+        <div class="sidebar-note">Your PDFs are stored locally in this project folder. Answers are generated from retrieved document passages.</div>
+      </aside>
+
+      <section class="chat-panel">
+        <div class="chat-header">
+          <div><h2>Ask your documents</h2><p>Get answers grounded in your uploaded PDFs.</p></div>
+          <div class="pill">● RAG enabled</div>
+        </div>
+        <div id="chatMessages" class="messages">
+          <div class="welcome">
+            <div class="welcome-icon">✦</div>
+            <h2>Your documents, ready to answer.</h2>
+            <p>Upload a PDF, then ask a question. Source pages will appear with each answer.</p>
+            <div class="suggestions">
+              <button class="suggestion">Summarize the uploaded document.</button>
+              <button class="suggestion">What are the main findings?</button>
+              <button class="suggestion">List the important methods used.</button>
+            </div>
+          </div>
+        </div>
+        <form id="chatForm" class="composer">
+          <textarea id="question" rows="1" placeholder="Ask a question about your PDFs..." required></textarea>
+          <button id="sendButton" type="submit">Send ↗</button>
+        </form>
+        <div class="disclaimer">AI-generated answers can be incorrect. Verify important information against the cited pages.</div>
+      </section>
+    </main>
+  </div>
+  <script src="/static/script.js"></script>
+</body>
+</html>
